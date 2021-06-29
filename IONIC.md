@@ -1,4 +1,4 @@
-# Test IONIC - Motiv +
+# Test IONIC
 _Ce repository a pour but de tester les compétences des candidats à l'embauche de Motiv+_
 
 ## Préambule 
