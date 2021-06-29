@@ -1,7 +1,7 @@
 _Ce wiki a pour but de tester les compétences des candidats à l'embauche de Motiv+_
 
 ## Préambule 
-2. Lire tout ce README avant de commencer
+2. Lire entièrement ce README avant de commencer
 3. Documentations : [NPM](https://www.npmjs.com/), [Angular](https://angular.io/), [IONIC](https://ionicframework.com/)
 
 ## Consignes
