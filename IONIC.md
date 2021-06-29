@@ -1,13 +1,12 @@
-# Test IONIC
-_Ce repository a pour but de tester les compétences des candidats à l'embauche de Motiv+_
+_Ce wiki a pour but de tester les compétences des candidats à l'embauche de Motiv+_
 
 ## Préambule 
-1. Forker ce repository (si fork dans un repo privé, ajouter _j-catania_ dans les collaborateurs)
 2. Lire tout ce README avant de commencer
 3. Documentations : [NPM](https://www.npmjs.com/), [Angular](https://angular.io/), [IONIC](https://ionicframework.com/)
 
 ## Consignes
-Utiliser un starter IONIC pour initier un projet
+1. Utiliser un starter IONIC pour initier un projet
+2. Créer un repository GitHub pour partager votre travail (si repo privé, ajouter _j-catania_ en contributeur)
 
 ### Page de connexion
 1. Cette page de connexion devra contenir seulement un champ demandant l'_username_
