@@ -14,7 +14,7 @@ _Ce wiki a pour but de tester les compétences des candidats à l'embauche de Mo
     * URL de l'API https://jsonplaceholder.typicode.com/users
     * L'utilisateur sera connecté seulement si l'_username_ renseigné dans le champ de connexion existe dans l'API
     * Si aucun utilisateur n'est trouvé, un message est affiché
-    * Si un utilisateur est trouvé, il est redirigé vers la page d'information
+    * Si un utilisateur est trouvé, il est redirigé vers la page d'informations
 
 ### Page d'informations
 1. Toutes les informations de l'utilisateur connecté sont affichées de manière ergonome
