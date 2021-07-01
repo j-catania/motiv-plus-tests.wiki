@@ -19,4 +19,12 @@ _Ce wiki a pour but de tester les compétences des candidats à l'embauche de Mo
 
 ### Page d'informations
 1. Toutes les informations de l'utilisateur connecté sont affichées de manière ergonome
-2. Les champs "complexes" sont interprétés. Par exemple, le clic sur le numéro de téléphone, ouvre l'application _Téléphone_ du smarthphone
+2. Les champs "complexes" sont interprétés
+    * Exemple : le clic sur le numéro de téléphone, ouvre l'application _Téléphone_ du smarthphone
+
+### Page caméra
+1. À l'ouverture de cette page, un lien sera affiché : "Ouvrir la caméra"
+2. Au clic sur ce lien, la caméra du smarthphone s'ouvre, l'utilisateur peut prendre une photo.
+3. Une fois la photo validée et de retour sur la Page caméra, la photo s'affiche en dessous du lien
+
+_Documentation [Ionic Native](https://ionicframework.com/docs/native/community) (très utile pour la caméra) - Documentation du plugin [Ionic Caméra](https://ionicframework.com/docs/native/camera)_
