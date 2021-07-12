@@ -4,28 +4,24 @@ _Ce wiki a pour but de tester les compétences des candidats à l'embauche de Mo
 ## Préambule 
 1. Lire entièrement ce README avant de commencer
 2. Le but n'est pas de voir si vous savez déjà utiliser ces outils mais de savoir comment vous travailler quand un problème se présente à vous
-3. Documentations : [NPM](https://www.npmjs.com/), [NestJS](https://docs.nestjs.com/)
+3. Documentations : [NPM](https://www.npmjs.com/), [NestJS](https://nestjs.com/)
 
 ## Consignes
 1. Générer un [nouveau projet](https://docs.nestjs.com/first-steps#setup) NestJS
 2. Créer un repository GitHub pour partager votre travail (si repo privé, ajouter _j-catania_ en contributeur)
+3. Nul besoin de base de données, une simple variable pour stocker suffira pour ce test
 
-### Page de connexion
-1. Cette page de connexion devra contenir seulement un champ demandant l'_username_
-2. Créer un service Angular de connexion
-    * URL de l'API https://jsonplaceholder.typicode.com/users
-    * L'utilisateur sera connecté seulement si l'_username_ renseigné dans le champ de connexion existe dans l'API
-    * Si aucun utilisateur n'est trouvé, un message est affiché
-    * Si un utilisateur est trouvé, il est redirigé vers la page d'informations
+### API _Pizza_
+1. L'entité _pizza_ est décrite comme ci-dessous : 
+   * id : string
+   * price: number 
+   * nom : string
+   * description : string
+2. Créer le [CRUD](https://fr.wikipedia.org/wiki/CRUD) RestFul
+   * GET /pizze - Récupération de la liste des pizzas
+   * GET /pizze/{id} - Récupération de la pizza avec l'ID en paramètre
+   * DELETE /pizze/{id} - Suppression de la pizza avec l'ID en paramètre
+   * PUT /pizze - Ajoute une pizza à la ressource
+   * PATCH /pizze/{id} - Met à jour la pizza avec l'ID en paramètre
 
-### Page d'informations
-1. Toutes les informations de l'utilisateur connecté sont affichées de manière ergonome
-2. Les champs "complexes" sont interprétés
-    * Exemple : le clic sur le numéro de téléphone, ouvre l'application _Téléphone_ du smarthphone
-
-### Page caméra
-1. À l'ouverture de cette page, un lien sera affiché : "Ouvrir la caméra"
-2. Au clic sur ce lien, la caméra du smarthphone s'ouvre, l'utilisateur peut prendre une photo.
-3. Une fois la photo validée et de retour sur la Page caméra, la photo s'affiche en dessous du lien
-
-_Documentation [Ionic Native](https://ionicframework.com/docs/native/community) (très utile pour la caméra) - Documentation du plugin [Ionic Caméra](https://ionicframework.com/docs/native/camera)_
+_Documentation de [création d'un projet NestJS](https://docs.nestjs.com/first-steps) - Documentation d'un [controller NestJS](https://docs.nestjs.com/controllers)_
